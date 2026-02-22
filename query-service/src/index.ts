@@ -250,7 +250,7 @@ app.get('/api/analytics/sales/hourly', async (req: Request, res: Response): Prom
     [hours]
   );
 
-  const points: HourlyPoint[] = result.rows.map((row) => ({
+  const points: HourlyPoint[] = result.rows.map((row: any) => ({
     hourTimestamp: new Date(row.hour_timestamp).toISOString(),
     totalOrders: Number(row.total_orders),
     totalRevenue: Number(row.total_revenue),

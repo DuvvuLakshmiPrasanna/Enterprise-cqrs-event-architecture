@@ -497,7 +497,7 @@ Read models lag write model by ~2-5 seconds under normal load:
 
 ### 🐳 1️⃣ System Startup – Docker Compose
 
-![Docker Services Running](screenshots/Screenshot%202026-02-22%20143317.png)
+![Docker Services Running](screenshots/Screenshot%202026-02-22%20151837.png)
 
 **Command:**
 
@@ -522,7 +522,7 @@ The entire distributed system launched successfully:
 
 ### 🟢 2️⃣ Service Health Verification
 
-![TypeScript Build & Health](screenshots/Screenshot%202026-02-22%20143506.png)
+![TypeScript Build & Health](screenshots/Screenshot%202026-02-22%20152941.png)
 
 **Command:**
 
@@ -545,7 +545,7 @@ All containers show `Up (healthy)` with correct port mappings.
 
 ### 🛒 3️⃣ Create Product (Command Service)
 
-![Create Product API](screenshots/Screenshot%202026-02-22%20144229.png)
+![Create Product API](screenshots/Screenshot%202026-02-22%20143317.png)
 
 **Endpoint:**
 
@@ -584,7 +584,7 @@ Content-Type: application/json
 
 ### 📦 4️⃣ Create Order (Command Service)
 
-![Create Order API](screenshots/Screenshot%202026-02-22%20144317.png)
+![Create Order API](screenshots/Screenshot%202026-02-22%20143506.png)
 
 **Endpoint:**
 
@@ -633,7 +633,7 @@ Content-Type: application/json
 
 ### 📊 5️⃣ Product Sales Analytics (Query Service)
 
-![Product Sales Analytics](screenshots/Screenshot%202026-02-22%20151837.png)
+![Product Sales Analytics](screenshots/Screenshot%202026-02-22%20143704.png)
 
 **Endpoint:**
 
@@ -663,7 +663,7 @@ GET http://localhost:8081/api/analytics/products/2/sales
 
 ### 💰 6️⃣ Category Revenue Analytics
 
-![Category Revenue](screenshots/Screenshot%202026-02-22%20143704.png)
+![Category Revenue](screenshots/Screenshot%202026-02-22%20143818.png)
 
 **Write Database Schema Verification:**
 
@@ -706,7 +706,7 @@ GET http://localhost:8081/api/analytics/categories/Electronics/revenue
 
 ### 👤 7️⃣ Customer Lifetime Value (LTV)
 
-![Customer LTV](screenshots/Screenshot%202026-02-22%20143818.png)
+![Customer LTV](screenshots/Screenshot%202026-02-22%20144229.png)
 
 **Read Database Schema Verification:**
 
@@ -750,8 +750,7 @@ GET http://localhost:8081/api/analytics/customers/1/lifetime-value
 ---
 
 ### 🔄 8️⃣ Sync Status – Eventual Consistency Proof
-
-![Complete System Verification](screenshots/Screenshot%202026-02-22%20152941.png)
+![Complete System Verification](screenshots/Screenshot%202026-02-22%20144317.png)
 
 **Endpoint:**
 
