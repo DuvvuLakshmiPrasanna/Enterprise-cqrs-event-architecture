@@ -1,0 +1,64 @@
+### Health checks
+GET http://localhost:8080/health
+
+### Create product
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "Keyboard",
+  "category": "electronics",
+  "price": 50,
+  "stock": 100
+}
+
+### Upsert customer
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "customerId": 501,
+  "name": "Customer 501",
+  "email": "customer501@example.com"
+}
+
+### Create order
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "customerId": 501,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2,
+      "price": 50
+    }
+  ]
+}
+
+### Change product price
+PUT http://localhost:8080/api/products/1/price
+Content-Type: application/json
+
+{
+  "price": 55
+}
+
+### Product sales analytics
+GET http://localhost:8081/api/analytics/products/1/sales
+
+### Product current snapshot
+GET http://localhost:8081/api/analytics/products/1/current
+
+### Category revenue analytics
+GET http://localhost:8081/api/analytics/categories/electronics/revenue
+
+### Customer LTV analytics
+GET http://localhost:8081/api/analytics/customers/501/lifetime-value
+
+### Hourly sales analytics
+GET http://localhost:8081/api/analytics/sales/hourly?hours=24
+
+### Sync status
+GET http://localhost:8081/api/analytics/sync-status
